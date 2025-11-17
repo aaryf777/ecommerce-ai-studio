@@ -1,8 +1,8 @@
 require('dotenv').config();
 const Fastify = require('fastify');
 const cors = require('@fastify/cors');
-const multipart = require('@fastify/multipart');
-const routes = require('./routes/index');
+const multipart = require('fastify-multipart');
+const routes = require('./app/routes/index');
 
 const fastify = Fastify({ logger: true });
 

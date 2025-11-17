@@ -54,3 +54,56 @@ Backend plan -
             10. body_type
             11. Created_at
             12. updated_at
+
+
+// Endpoints - 
+
+/generate
+{
+    "flowTYpe": "generate",
+    "productInfo": {
+        "sellerId": "",
+        "description": ""
+    },
+    "modelInfo": {
+        "processingType": ["imagesProcessing", "imagesProcessingWithAIModel", "imagesProcessingWithAIVideo"],
+        "bodyType": ["slim", "thick"]
+    }
+}
+
+{
+    "productInfo": {
+        "sellerId": "",
+        "description": ""
+    },
+    "modelInfo": {
+        "processingType": ["imagesProcessing", "imagesProcessingWithAIModel", "imagesProcessingWithAIVideo"],
+        "bodyType": ["slim", "thick"]
+    },
+    "flowTYpe": "regenerate",
+    "images":{
+        [
+            {
+                "imageId": 1231
+                "sellerPromt": "akjsdhfjklsadf"
+            },
+            {
+                "imageId": 1232
+                "sellerPromt": "akjsdhfjklsadf"
+            },
+            {
+                "imageId": 1233
+                "sellerPromt": "akjsdhfjklsadf"
+            }
+        ]
+    }
+}
+
+/accept
+{
+    "sellerAcceptedImages":[1231, 1232, 1233],
+    "productInfo": {
+        "sellerId": "",
+        "description": ""
+    }
+}
